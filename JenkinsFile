@@ -74,6 +74,7 @@ pipeline {
 				bat "xcopy \"$WORKSPACE\\StreamDeck-dmxc3-Plugin\\bin\\Release\\netstandard2.0\\OpenMacroBoard.SDK.dll\" \"$WORKSPACE\\output\\dependencies\\\" /F /R /Y /I"
 				bat "xcopy \"$WORKSPACE\\StreamDeck-dmxc3-Plugin\\bin\\Release\\netstandard2.0\\SixLabors.ImageSharp.dll\" \"$WORKSPACE\\output\\dependencies\\\" /F /R /Y /I"
 				bat "xcopy \"$WORKSPACE\\StreamDeck-dmxc3-Plugin\\bin\\Release\\netstandard2.0\\HidSharp.dll\" \"$WORKSPACE\\output\\dependencies\\\" /F /R /Y /I"
+				bat "xcopy \"$WORKSPACE\\StreamDeck-dmxc3-Plugin\\bin\\Release\\netstandard2.0\\System.Text.Encoding.CodePages.dll\" \"$WORKSPACE\\output\\dependencies\\\" /F /R /Y /I"
 				
 				dir('output') {
 					archiveArtifacts artifacts: '**/*.*'
